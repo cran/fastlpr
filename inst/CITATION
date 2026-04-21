@@ -1,0 +1,16 @@
+bibentry(bibtype = "Manual",
+    title        = "{fastLPR}: Fast Local Polynomial Regression via NUFFT in {MATLAB}, {Python}, and {R}",
+    author       = c(person(given = "Ying",
+                            family = "Wang",
+                            email = "yingwangrigel@gmail.com"),
+                     person(given = "Min",
+                            family = "Li"),
+                     person(given = "Deirel",
+                            family = "Paz-Linares"),
+                     person(given = c("Pedro", "A."),
+                            family = "Valdes-Sosa")),
+    year         = "2026",
+    note         = "R package version 1.0.0",
+    url          = "https://github.com/rigelfalcon/fastLPR",
+    header       = "To cite fastLPR in publications use:"
+)
